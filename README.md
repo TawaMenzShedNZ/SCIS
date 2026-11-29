@@ -17,6 +17,10 @@ Features
 * Access Control for Devices attached
 * Reporting on Access Dates / Times / Devices
 
+Recent Changes
+---------------
+Nov 2026 - Uploaded "machine_box_WWN_High_retained_FOB_v01" - code to keep fob retained instead of swipe.
+
 Upcoming Changes
 -------------
 Enhancements coming for higher amperage Devices and better access management rules (sometime 2025).
